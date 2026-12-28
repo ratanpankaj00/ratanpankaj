@@ -1,0 +1,242 @@
+:root {
+    /* background-color */
+    --primary-bg: #172554;
+    --secondary-bg: #F5F3EF;
+
+    /* Text colour */
+    --primary-text: #EA580C;
+    --secondary-text: #334155;
+
+    /* rest color */
+    --rest-color: #ffffff;
+
+    /* Links color */
+    --active-link: #EA580C;
+    --hover-link: #FB923C;
+    --normal-link: #F5F3EF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--secondary-bg);
+    font-family: "Inter", sans-serif;
+}
+
+#nav_bar {
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav_link a img {
+    height: 15px;
+    width: 15px;
+}
+
+.nav_link a {
+    display: flex;
+    gap: 1.5px;
+    flex-direction: row;
+    font-size: 0.8rem;
+}
+
+a {
+    color: var(--normal-link);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--hover-link);
+}
+
+a:active {
+    columns: var(--active-link);
+}
+
+#nav_list {
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+/* PART - 1 */
+
+/* Typing Cursor */
+#typing-line {
+    color: #ffffff;
+    font-size: 1.75rem;
+}
+
+.typing-cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1em;
+    background-color: var(--primary-text);
+    margin-left: 3px;
+    vertical-align: -2px;
+    animation: blink 0.7s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+#animation-toggle {
+    border: none;
+    background-color: var(--primary-bg);
+    cursor: pointer;
+    display: flex;
+    align-self: flex-end;
+}
+
+#part1 {
+    display: flex;
+    min-height: 30rem;
+    padding: 30px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-position: center;
+    background-size: cover;
+    background-image:
+        linear-gradient(rgba(23, 37, 84, 0.8), rgba(23, 37, 84, 0.8)),
+        url(Images/part1bg.jpg);
+}
+
+#right_content img {
+    width: 100%;
+    box-shadow: 10px 10px 25px var(--primary-bg);
+    height: auto;
+    max-width: 250px;
+}
+
+#left_content {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    text-align: center;
+    background-color: var(--primary-bg);
+    background-blend-mode: color;
+    padding: 25px;
+}
+
+#left_content h1 {
+    color: var(--primary-text);
+    font-size: 1.8rem;
+}
+
+#left_content h2 {
+    color: var(--secondary-bg);
+    margin-top: 8px 8px;
+    font-size: 0.8rem;
+    font-weight: 200;
+}
+
+#left_content img {
+    height: 18px;
+    width: auto;
+}
+
+#hirebtn {
+    padding: 5px 15px 5px 15px;
+    margin: auto;
+    background-color: var(--secondary-bg);
+    color: #EA580C;
+    font-size: 0.8rem;
+    font-weight: bolder;
+}
+
+#hirebtn a {
+    color: var(--primary-text);
+}
+
+/* SKILLS */
+
+#skills {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    padding: 2rem 5%;
+    overflow: visible;
+}
+
+/* Rectangular content box */
+.skills-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    min-height: 140px;
+    margin-left: 65px;
+    padding: 1.5rem 2rem 1.5rem 90px;
+
+    background-color: var(--primary-bg);
+    color: var(--secondary-bg);
+    border-radius: 12px;
+}
+
+/* Circular logo background */
+.skill-img {
+    position: absolute;
+    left: -65px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+
+    background-color: var(--secondary-bg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-bg);
+    z-index: 1;
+}
+
+/* Logo */
+.skill-img img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+/* Text */
+.skill-data {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    z-index: 2;
+}
+
+/* Alternate sections: Python, CSS, Git */
+#skills>.skills-section:nth-of-type(odd) {
+    margin-left: 0;
+    margin-right: 65px;
+
+    padding-left: 2rem;
+    padding-right: 90px;
+}
+
+/* Move alternating logos to the right */
+#skills>.skills-section:nth-of-type(odd) .skill-img {
+    left: auto;
+    right: -65px;
+}
