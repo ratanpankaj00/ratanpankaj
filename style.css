@@ -47,16 +47,16 @@ body {
     font-size: 0.8rem;
 }
 
-a {
+.nav_link a {
     color: var(--normal-link);
     text-decoration: none;
 }
 
-a:hover {
+.nav_link a:hover {
     color: var(--hover-link);
 }
 
-a:active {
+.nav_link a:active {
     columns: var(--active-link);
 }
 
@@ -167,76 +167,49 @@ a:active {
 
 /* SKILLS */
 
-#skills {
+#skills{
+    align-self: center;
     display: flex;
     flex-direction: column;
-    gap: 3.5rem;
-    padding: 2rem 5%;
-    overflow: visible;
+    gap: 1rem;
 }
-
-/* Rectangular content box */
-.skills-section {
-    position: relative;
+.skills-section{
     display: flex;
     align-items: center;
-
-    min-height: 140px;
-    margin-left: 65px;
-    padding: 1.5rem 2rem 1.5rem 90px;
-
+    flex-direction: column;
+    width: 500px;
+    height: max-content;
+    /* border: 2px solid var(--primary-text);/ */
+    padding: 10px;
     background-color: var(--primary-bg);
-    color: var(--secondary-bg);
-    border-radius: 12px;
+    color: var(--normal-link);
+
+}
+.skill-img img{ 
+    width: 1.25rem;
+    height: auto;
 }
 
-/* Circular logo background */
-.skill-img {
-    position: absolute;
-    left: -65px;
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 230px;
-    height: 230px;
-    border-radius: 50%;
-
-    background-color: var(--secondary-bg);
-
+/* Footer */
+#footer{
     display: flex;
+    flex-direction: column;
+    background-color: var(--secondary-text);
     align-items: center;
-    justify-content: center;
-    background-color: var(--primary-bg);
-    z-index: 1;
+    gap: 2rem;
+    color: var(--normal-link);
+    padding: 2rem;
 }
-
-/* Logo */
-.skill-img img {
-    width: 150px;
-    height: 150px;
-    object-fit: contain;
-    border-radius: 30px;
+.footer_link{
+    list-style: none;
+    gap: 1rem;
 }
-
-/* Text */
-.skill-data {
-    flex: 1;
-    min-width: 0;
-    position: relative;
-    z-index: 2;
+.footer_link a{
+    color: var(--normal-link);
+    text-decoration: none;
+    padding: 1rem;
+    margin: 1em;
 }
-
-/* Alternate sections: Python, CSS, Git */
-#skills>.skills-section:nth-of-type(odd) {
-    margin-left: 0;
-    margin-right: 65px;
-
-    padding-left: 2rem;
-    padding-right: 90px;
-}
-
-/* Move alternating logos to the right */
-#skills>.skills-section:nth-of-type(odd) .skill-img {
-    left: auto;
-    right: -65px;
+.footer_link a:hover{
+    text-decoration: underline;
 }
